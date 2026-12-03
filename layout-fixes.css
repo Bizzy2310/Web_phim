@@ -12,5 +12,12 @@
 .detail-hero{overflow:hidden;background:var(--bg,#12141b)}
 .detail-hero:before{content:"";position:absolute;left:0;right:0;bottom:-1px;height:160px;background:linear-gradient(transparent,var(--bg,#12141b));pointer-events:none;z-index:0}
 .detail-hero-inner{position:relative;z-index:1}
-.home .hero:after{bottom:-1px;background:linear-gradient(transparent,var(--bg,#12141b))}
+.home .hero:after{bottom:-1px;background:linear-gradient(transparent,var(--bg,#12141b) 60%)}
 @media(max-width:700px){.ranked .movie-card .card-copy{column-gap:8px;row-gap:2px}.ranked .movie-card .card-copy .rank{padding-right:2px}.home .movie-section h2,.home .categories h2,.watch .recommendations h2,.detail-content .recommendations h2{font-size:20px;line-height:1.4;margin-bottom:16px}.ranked .movie-card .card-copy .movie-meta{margin-top:10px}.detail-hero:before{height:100px}}
+
+/* Match the gold outline/title state without resizing or shifting the card. */
+.movie-card .poster:after{content:"";position:absolute;inset:0;border:2px solid transparent;border-radius:inherit;pointer-events:none;z-index:2;transition:border-color .18s ease}
+.movie-card .card-copy h3{transition:color .18s ease}
+@media(hover:hover) and (pointer:fine){.movie-card:hover .poster:after{border-color:var(--gold)}.movie-card:hover .card-copy h3{color:var(--gold)}}
+.movie-card:focus-visible{outline:none}.movie-card:focus-visible .poster:after{border-color:var(--gold)}.movie-card:focus-visible .card-copy h3{color:var(--gold)}
+@media(prefers-reduced-motion:reduce){.movie-card .poster:after,.movie-card .card-copy h3{transition:none}}

@@ -1,7 +1,7 @@
 'use strict';
 const detailImage = name => 'assets/detail-' + name + '.png';
 const detailCast = [['Jang Na-ra','Cha Eun-kyung',0],['Kim Hye-yoon','Kang Hye-sung',1],['Park Hae-jin','Park Tae-soo',2],['Pyo Ji-hoon','Jeon Eun-ho',3],['Ji Seung-hyun','Kim Ji-sang',4],['Kim So-eun','Jin Yu-hee',5],['Lee Sung-kyung','Han Jae-min',0],['Lee Sung-kyung','Han Jae-min',0],['Lee Sung-kyung','Han Jae-min',0]];
-function detailBanners(){return `<div class="detail-banners">${[1,2,3].map(i=>`<aside>${pic(detailImage('imgNhQungCaoFillReplaceImageDThaynh'),'Quảng cáo tài trợ')}<button data-close-detail-ad aria-label="Đóng quảng cáo ${i}">×</button></aside>`).join('')}</div>`}
+function detailBanners(){return `<div class="detail-banners">${[1,2,3].map(i=>`<aside>${pic(detailImage('imgNhQungCaoFillReplaceImageDThaynh'),'Quảng cáo tài trợ')}</aside>`).join('')}</div>`}
 function detailCarousel(title,content,kind){return `<section class="detail-carousel"><div class="detail-section-heading"><h2>${title}</h2><div><button data-detail-scroll="-1" aria-label="${title} trước">‹</button><button data-detail-scroll="1" aria-label="${title} tiếp theo">›</button></div></div><div class="detail-track ${kind}">${content}</div></section>`}
 function detail(movie,tab='episodes'){
  const m=allMovies().find(item=>item.title===movie)||primary,isPrimary=m.title===primary.title;
@@ -20,7 +20,7 @@ document.addEventListener('click',event=>{
  }
  if(button.hasAttribute('data-detail-scroll')){const track=button.closest('.detail-carousel').querySelector('.detail-track');track.scrollBy({left:Number(button.dataset.detailScroll)*track.clientWidth*.8,behavior:'smooth'})}
  if(button.hasAttribute('data-detail-episode')){currentEpisode=+button.dataset.detailEpisode;location.hash=movieLink({title:button.dataset.movie})}
- if(button.hasAttribute('data-close-detail-ad'))button.closest('aside').remove();
+
 });
 document.addEventListener('keydown',event=>{if(event.target.matches('[data-detail-tab]')&&['ArrowLeft','ArrowRight','Home','End'].includes(event.key)){event.preventDefault();const tabs=[...document.querySelectorAll('[data-detail-tab]')];const next=event.key==='Home'?tabs[0]:event.key==='End'?tabs[1]:tabs.find(t=>t!==event.target);next.click();next.focus()}});
 document.addEventListener('change',event=>{if(event.target.id==='detailSeason'){const first=event.target.value==='1';document.querySelector('#detail-episodes .schedule').hidden=first;const third=document.querySelector('[data-detail-episode="3"]');third.disabled=!first;third.innerHTML=first?'Tập 03':'Tập 03<br><small>Sắp chiếu</small>'}});
