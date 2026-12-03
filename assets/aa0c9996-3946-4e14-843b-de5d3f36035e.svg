@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="834" height="590" viewBox="0 0 834 590" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect id="Mask" width="834" height="590" fill="url(#paint0_linear_0_506)"/>
+<defs>
+<linearGradient id="paint0_linear_0_506" x1="-237.909" y1="281.725" x2="937.187" y2="286.428" gradientUnits="userSpaceOnUse">
+<stop stop-opacity="0"/>
+<stop offset="0.145355" stop-opacity="0.05"/>
+<stop offset="0.148275" stop-color="#727272" stop-opacity="0.249955"/>
+<stop offset="0.446757" stop-color="#CFCFCF" stop-opacity="0.682403"/>
+<stop offset="0.885225" stop-color="#E6E6E6"/>
+<stop offset="0.99" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>
