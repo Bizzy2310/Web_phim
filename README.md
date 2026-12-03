@@ -12,6 +12,8 @@ Các màn hình: `#home`, `#watch`, `#sponsor`. Menu cũng có tìm kiếm, danh
 
 Trang chủ trên Desktop/Tablet hiển thị quảng cáo đầu trang theo Figma; nhấn nút đóng dưới banner để hiện menu. Quảng cáo dọc trên Desktop có nút đóng riêng ở mép trong; bản bên phải được lật ngang đúng theo thiết kế.
 
+Banner tài trợ lớn giữa trang cũng hiện ngay trên trang chủ. Trên Desktop/Tablet, banner nằm dưới các ô thể loại và có nút đóng phía trên; đóng banner sẽ hiện lại cặp quảng cáo nhỏ ở vị trí đó. Mobile dùng dialog tài trợ theo thiết kế riêng.
+
 ## Đưa lên GitHub Pages
 
 1. Tạo repository **Public**, ví dụ `rap-dem-demo`.
