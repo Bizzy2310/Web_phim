@@ -10,6 +10,8 @@ Mặt nạ SVG của banner và thẻ thể loại được đóng gói trực t
 
 Các màn hình: `#home`, `#watch`, `#sponsor`. Menu cũng có tìm kiếm, danh mục và phim đã lưu. Nhấn banner hoặc **Liên hệ hợp tác** để xem Dialog tài trợ.
 
+Trang chủ trên Desktop/Tablet hiển thị quảng cáo đầu trang theo Figma; nhấn nút đóng dưới banner để hiện menu. Quảng cáo dọc trên Desktop có nút đóng riêng ở mép trong; bản bên phải được lật ngang đúng theo thiết kế.
+
 ## Đưa lên GitHub Pages
 
 1. Tạo repository **Public**, ví dụ `rap-dem-demo`.
