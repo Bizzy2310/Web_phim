@@ -21,3 +21,5 @@
 @media(hover:hover) and (pointer:fine){.movie-card:hover .poster:after{border-color:var(--gold)}.movie-card:hover .card-copy h3{color:var(--gold)}}
 .movie-card:focus-visible{outline:none}.movie-card:focus-visible .poster:after{border-color:var(--gold)}.movie-card:focus-visible .card-copy h3{color:var(--gold)}
 @media(prefers-reduced-motion:reduce){.movie-card .poster:after,.movie-card .card-copy h3{transition:none}}
+
+.recommendations{position:relative}.track-next[hidden]{display:none!important}.track-prev{left:0;right:auto}.track-prev img{transform:rotate(180deg)}
