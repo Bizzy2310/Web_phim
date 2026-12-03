@@ -27,3 +27,7 @@ body{overflow-x:clip}.rapdem-header-banner{height:152px;position:absolute;top:0;
 @media(min-width:701px){.home.entry-ad-open .rapdem-header-banner{height:calc(100vw * 152 / 1920);gap:calc(100vw * 8 / 1920)}.home.entry-ad-open .rapdem-header-banner>img{height:calc(100vw * 120 / 1920);object-fit:cover}.home.entry-ad-open .rapdem-header-banner button{width:24px;height:24px}.home.entry-ad-open .rapdem-edge-banner{display:block;top:calc(100vw * 167 / 1920);width:calc(100vw * 112 / 1920);height:calc(100vw * 738 / 1920)}.home.entry-ad-open .rapdem-edge-banner>img{width:calc(100vw * 100 / 1920);height:100%;object-fit:cover}.home.entry-ad-open .rapdem-edge-banner.right{top:calc(100vw * 170 / 1920);right:-8px}.home.entry-ad-open .rapdem-edge-banner button{width:18px;height:18px}}
 @media(max-width:1100px){.home.entry-ad-open .rapdem-partner-dialog>button{width:24px;height:24px}}
 @media(max-width:700px){.home.entry-ad-open .rapdem-partner-dialog{position:fixed;top:30%;left:5%;width:90%;aspect-ratio:1697 / 478;min-height:125px;border-width:2px}.home.entry-ad-open .rapdem-partner-dialog>button{width:32px;height:32px;top:4px;right:4px}}
+
+/* Keep the opening offer at the lower edge of the movie hero. */
+@media(min-width:1101px){.home.entry-ad-open .rapdem-partner-dialog{top:calc(860px - (100vw * 478 / 1920) - 20px)}}
+@media(min-width:701px) and (max-width:1100px){.home.entry-ad-open .rapdem-partner-dialog{top:calc(630px - (100vw * 478 / 1920) - 20px)}}
