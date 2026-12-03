@@ -19,9 +19,11 @@ body{overflow-x:clip}.rapdem-header-banner{height:152px;position:absolute;top:0;
 @media(min-width:701px){body.home:has(.rapdem-header-banner) .site-header{visibility:hidden}}
 @media(min-width:701px) and (max-width:1100px){.rapdem-header-banner{height:90px;gap:4.737px}.rapdem-header-banner>img{height:71.053px;border-radius:4.737px}.rapdem-header-banner button{width:14.211px;height:14.211px}}
 
-/* Figma center banner follows the document below the category cards. */
-@media(min-width:701px){body.home:has(.rapdem-partner-dialog) .categories+.rapdem-banner-strip{visibility:hidden;height:92px}}
-@media(min-width:1700px){.rapdem-partner-dialog{top:934.555px;left:6px;width:100%;gap:9.1px}.rapdem-partner-dialog>button{width:27.299px;height:27.299px}.rapdem-partner-dialog>img{height:136.493px;border-radius:9.1px}}
-@media(min-width:701px) and (max-width:1100px){.rapdem-partner-dialog{top:846px;left:31px;width:calc(100% - 65px)}}
-@media(min-width:1700px){body.home:has(.rapdem-partner-dialog) .categories+.rapdem-banner-strip{height:120px}}
-@media(min-width:701px) and (max-width:1100px){body.home:has(.rapdem-partner-dialog) .categories+.rapdem-banner-strip{height:133px}}
+/* Entry advertising matches Figma 1433:39114; X restores the complete home. */
+.home.entry-ad-open .rapdem-partner-dialog{position:absolute;top:calc(100vw * 599 / 1920);left:calc(100% * 112 / 1920);width:calc(100% * 1697 / 1920);height:auto;aspect-ratio:1697 / 478;transform:none;display:block;border:4px solid #e5b45b;border-radius:10px;overflow:hidden;box-shadow:4px 11px 12.2px #ffcc0033;z-index:25}
+.home.entry-ad-open .rapdem-partner-dialog>.entry-offer-art{display:block;width:100%;height:100%;object-fit:cover;border-radius:6px;background:transparent}
+.home.entry-ad-open .rapdem-partner-dialog>button{position:absolute;top:1.88%;right:1.35%;width:46px;height:46px;background:#000;border:1.516px solid #fff;border-radius:50%;display:grid;place-items:center;padding:0;z-index:1}
+.home.entry-ad-open .rapdem-partner-dialog>button img{width:auto;height:auto;max-width:none}
+@media(min-width:701px){.home.entry-ad-open .rapdem-header-banner{height:calc(100vw * 152 / 1920);gap:calc(100vw * 8 / 1920)}.home.entry-ad-open .rapdem-header-banner>img{height:calc(100vw * 120 / 1920);object-fit:cover}.home.entry-ad-open .rapdem-header-banner button{width:24px;height:24px}.home.entry-ad-open .rapdem-edge-banner{display:block;top:calc(100vw * 167 / 1920);width:calc(100vw * 112 / 1920);height:calc(100vw * 738 / 1920)}.home.entry-ad-open .rapdem-edge-banner>img{width:calc(100vw * 100 / 1920);height:100%;object-fit:cover}.home.entry-ad-open .rapdem-edge-banner.right{top:calc(100vw * 170 / 1920);right:-8px}.home.entry-ad-open .rapdem-edge-banner button{width:18px;height:18px}}
+@media(max-width:1100px){.home.entry-ad-open .rapdem-partner-dialog>button{width:36px;height:36px}}
+@media(max-width:700px){.home.entry-ad-open .rapdem-partner-dialog{position:fixed;top:30%;left:5%;width:90%;aspect-ratio:1697 / 478;min-height:125px;border-width:2px}.home.entry-ad-open .rapdem-partner-dialog>button{width:32px;height:32px;top:4px;right:4px}}
